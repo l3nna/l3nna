@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**l3nna/l3nna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# H E L E N A
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`electrical engineering & computer science`
+
+from Croatia 🇭🇷 · based in Belgrade
+
+School of Electrical Engineering, University of Belgrade
+
+<br>
+
+──────────────────────────────
+
+### interests
+
+robotics / embedded systems / electronics  
+computer architecture / low-level programming
+
+<br>
+
+### languages & tools
+
+<img src="https://skillicons.dev/icons?i=c,cpp,py,linux,arduino,raspberrypi,git&theme=dark" />
+
+<br>
+
+`KiCad` · `Qt` · `ESP32`
+
+<br>
+
+──────────────────────────────
+
+<sub>away from the computer: piano, guitar & photography</sub>
+
+</div>
